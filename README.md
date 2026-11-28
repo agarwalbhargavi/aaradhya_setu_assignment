@@ -27,8 +27,6 @@ Experience the complete puja booking workflow, admin dashboard, and mock WhatsAp
 
 [![Live Demo](https://img.shields.io/badge/🪔_LIVE_DEMO-Visit_PujaFlow-E85D04?style=for-the-badge)](https://aaradhya-setu-assignment.vercel.app)
 
-**🔗 [Launch PujaFlow](https://aaradhya-setu-assignment.vercel.app)**
-
 </div>
 
 ## 🪔 About
