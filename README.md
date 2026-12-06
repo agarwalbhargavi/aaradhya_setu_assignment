@@ -616,20 +616,4 @@ Verify that search and workflow-stage filters correctly display matching message
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 👩‍💻 Author
 
-**Bhargavi**
-
-[![GitHub](https://img.shields.io/badge/GitHub-agarwalbhargavi-181717?style=for-the-badge&logo=github)](https://github.com/agarwalbhargavi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhargavi-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/bhargavi-agarwal-345675270)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-e85d04?style=for-the-badge&logo=vercel)](https://bhargavi-portfolio-one.vercel.app)
-
-<br/>
-
-<img src="assets/footer.svg" width="100%" alt="Row of glowing diyas"/>
-
-<div align="center">
-
-⭐ If you liked this project, give it a star.
-
-</div>
